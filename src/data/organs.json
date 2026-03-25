@@ -1,0 +1,114 @@
+[
+  {
+    "id": "demo",
+    "name": "Modelo GLTF (demo)",
+    "system": "digestivo",
+    "systemLabel": "Demostración técnica",
+    "shortDescription": "Modelo cargado con GLTFLoader; sustituye por tu GLB anatómico en /public/models.",
+    "mainFunction": "Validar carga de archivos .glb/.gltf y raycasting; en producción, usa mallas nombradas ORG_<id>."
+  },
+  {
+    "id": "heart",
+    "name": "Corazón",
+    "system": "circulatorio",
+    "systemLabel": "Sistema circulatorio",
+    "shortDescription": "Bomba muscular que impulsa la sangre por todo el organismo.",
+    "mainFunction": "Bombear sangre oxigenada y nutrientes a los tejidos y devolver sangre desoxigenada al pulmón."
+  },
+  {
+    "id": "brain",
+    "name": "Cerebro",
+    "system": "nervioso",
+    "systemLabel": "Sistema nervioso",
+    "shortDescription": "Órgano central del sistema nervioso; controla pensamiento, memoria y movimiento.",
+    "mainFunction": "Procesar información sensorial, regular funciones corporales y generar la conducta."
+  },
+  {
+    "id": "lungs",
+    "name": "Pulmones",
+    "system": "circulatorio",
+    "systemLabel": "Sistema circulatorio / respiratorio",
+    "shortDescription": "Par de órganos esponjosos donde se intercambia oxígeno y dióxido de carbono.",
+    "mainFunction": "Oxigenar la sangre y eliminar el CO₂ durante la respiración."
+  },
+  {
+    "id": "liver",
+    "name": "Hígado",
+    "system": "digestivo",
+    "systemLabel": "Sistema digestivo",
+    "shortDescription": "Glándula grande bajo el diafragma con múltiples funciones metabólicas.",
+    "mainFunction": "Metabolizar nutrientes, producir bilis y filtrar toxinas de la sangre."
+  },
+  {
+    "id": "stomach",
+    "name": "Estómago",
+    "system": "digestivo",
+    "systemLabel": "Sistema digestivo",
+    "shortDescription": "Órgano muscular en forma de saco donde se descompone parcialmente el alimento.",
+    "mainFunction": "Almacenar alimento, mezclarlo con ácidos y enzimas e iniciar la digestión de proteínas."
+  },
+  {
+    "id": "intestines",
+    "name": "Intestinos",
+    "system": "digestivo",
+    "systemLabel": "Sistema digestivo",
+    "shortDescription": "Tubo largo (delgado y grueso) donde se absorben nutrientes y se forma el heces.",
+    "mainFunction": "Completar la digestión y absorber agua, electrolitos y nutrientes."
+  },
+  {
+    "id": "kidneys",
+    "name": "Riñones",
+    "system": "circulatorio",
+    "systemLabel": "Sistema urinario / circulatorio",
+    "shortDescription": "Órganos en forma de judía que filtran la sangre y producen orina.",
+    "mainFunction": "Regular volumen y composición de líquidos, eliminar desechos y mantener el equilibrio ácido-base."
+  },
+  {
+    "id": "spine",
+    "name": "Columna vertebral",
+    "system": "oseo",
+    "systemLabel": "Sistema óseo",
+    "shortDescription": "Cadena de vértebras que protege la médula espinal y sostiene el tronco.",
+    "mainFunction": "Soportar el peso del cuerpo, proteger la médula y permitir movimientos del tronco."
+  },
+  {
+    "id": "femur",
+    "name": "Fémur",
+    "system": "oseo",
+    "systemLabel": "Sistema óseo",
+    "shortDescription": "Hueso más largo y resistente del cuerpo, situado en el muslo.",
+    "mainFunction": "Transmitir fuerzas entre cadera y rodilla y servir de apoyo al peso corporal."
+  },
+  {
+    "id": "skull",
+    "name": "Cráneo",
+    "system": "oseo",
+    "systemLabel": "Sistema óseo",
+    "shortDescription": "Conjunto de huesos que encierra y protege el encéfalo.",
+    "mainFunction": "Proteger el cerebro y dar inserción a músculos faciales y masticatorios."
+  },
+  {
+    "id": "biceps",
+    "name": "Bíceps braquial",
+    "system": "muscular",
+    "systemLabel": "Sistema muscular",
+    "shortDescription": "Músculo anterior del brazo con dos cabezas en el omóplato.",
+    "mainFunction": "Flexionar el codo y supinar el antebrazo."
+  },
+  {
+    "id": "quadriceps",
+    "name": "Cuádriceps",
+    "system": "muscular",
+    "systemLabel": "Sistema muscular",
+    "shortDescription": "Grupo de cuatro músculos en la parte frontal del muslo.",
+    "mainFunction": "Extender la rodilla y estabilizar la articulación durante la marcha."
+  },
+  {
+    "id": "spinal_cord",
+    "name": "Médula espinal",
+    "system": "nervioso",
+    "systemLabel": "Sistema nervioso",
+    "shortDescription": "Hilo nervioso que desciende por el canal vertebral.",
+    "mainFunction": "Transmitir señales entre cerebro y periferia y coordinar reflejos espinales."
+  }
+]
